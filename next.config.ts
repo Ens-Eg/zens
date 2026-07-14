@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Disable Strict Mode so GSAP/template scripts that bind on DOMContentLoaded
+  // aren't torn down and re-mounted during development.
+  reactStrictMode: false,
+  turbopack: {
+    root: __dirname,
+  },
 };
 
 export default nextConfig;

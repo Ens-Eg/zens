@@ -1,0 +1,62 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  color-scheme: light;
+  direction: rtl;
+}
+
+html,
+body,
+#ai-software-root {
+  font-family: "Cairo", "Inter Tight", sans-serif;
+}
+
+#ai-software-root {
+  min-height: 100%;
+  direction: rtl;
+}
+
+/* Light mode only — never apply dark variants */
+html.dark {
+  color-scheme: light;
+}
+
+#theme-toggle {
+  display: none !important;
+}
+
+/* Prefer logical text alignment under RTL */
+html[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+html[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+@media (width >= 64rem) {
+  html[dir="rtl"] .lg\:text-left {
+    text-align: right;
+  }
+
+  html[dir="rtl"] .lg\:text-right {
+    text-align: left;
+  }
+}
+
+@media (width >= 48rem) {
+  html[dir="rtl"] .md\:text-left {
+    text-align: right;
+  }
+
+  html[dir="rtl"] .md\:text-right {
+    text-align: left;
+  }
+}
+
+/* Keep centered elements truly centered in RTL */
+html[dir="rtl"] .mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
