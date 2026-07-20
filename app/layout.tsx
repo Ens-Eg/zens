@@ -27,7 +27,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Cairo:wght@300..900&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
           rel="stylesheet"
         />
         <link rel="stylesheet" href="/ai-software/assets/main.css" />
@@ -45,7 +45,7 @@ export default function RootLayout({
           href="/ai-software/apple-touch-icon.png"
         />
       </head>
-      <body className="bg-background-2">{children}</body>
+      <body className="bg-white">{children}</body>
     </html>
   );
 }
