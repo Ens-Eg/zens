@@ -2,9 +2,17 @@ import type { Metadata } from "next";
 import "./ai-software.css";
 
 export const metadata: Metadata = {
-  title: "AI Software || Nexsas",
+  title: "ENSEGYPT",
   description:
-    "Nexsas - Software, SaaS & Startup Tailwind Template with modern AI software landing page.",
+    "ENSE Egypt – حلول رقمية متكاملة لتطوير البرمجيات، مواقع الويب، تطبيقات الهواتف، والذكاء الاصطناعي.",
+  icons: {
+    icon: [
+      { url: "/ai-software/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/ai-software/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+    ],
+    shortcut: "/ai-software/favicon-32x32.png",
+    apple: [{ url: "/ai-software/apple-touch-icon.png", sizes: "180x180" }],
+  },
 };
 
 export default function RootLayout({
@@ -31,19 +39,6 @@ export default function RootLayout({
           rel="stylesheet"
         />
         <link rel="stylesheet" href="/ai-software/assets/main.css" />
-        <link
-          rel="icon"
-          type="image/png"
-          href="/ai-software/favicon-96x96.png"
-          sizes="96x96"
-        />
-        <link rel="icon" type="image/svg+xml" href="/ai-software/favicon.svg" />
-        <link rel="shortcut icon" href="/ai-software/favicon.ico" />
-        <link
-          rel="apple-touch-icon"
-          sizes="180x180"
-          href="/ai-software/apple-touch-icon.png"
-        />
       </head>
       <body className="bg-white">{children}</body>
     </html>
